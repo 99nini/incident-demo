@@ -1,4 +1,4 @@
 #!/bin/bash
 
 echo "Application Running"
-echo "Login Successful"
+echo "Login Failed"
