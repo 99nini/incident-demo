@@ -11,13 +11,13 @@ pipeline {
 
         stage('Test') {
             steps {
-                sh 'bash text.sh'
+                bat '"C:\\Program Files\\Git\\bin\\bash.exe" test.sh'
             }
         }
 
         stage('Deploy') {
             steps {
-                sh 'bash deploy.sh'
+                bat '"C:\\Program Files\\Git\\bin\\bash.exe" deploy.sh'
             }
         }
     }
