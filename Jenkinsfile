@@ -5,7 +5,7 @@ pipeline {
 
         stage('Build') {
             steps {
-                sh 'Echo "Building appliication..."'
+                bat 'Echo "Building appliication..."'
             }
         }
 
